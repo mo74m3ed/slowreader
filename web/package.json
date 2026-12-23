@@ -67,7 +67,7 @@
     "eslint": "10.10.0",
     "postcss-html": "2.0.0",
     "postcss-nesting": "14.0.1",
-    "postcss-selector-parser": "7.1.6",
+    "postcss-selector-parser": "7.1.8",
     "size-limit": "14.0.0",
     "svelte-check": "4.7.6"
   }
